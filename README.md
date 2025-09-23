@@ -38,3 +38,51 @@ Project ini dibuat dengan arsitektur **monorepo**: frontend (Next.js) dan backen
 ---
 
 ## 📂 Struktur Monorepo
+
+
+1. Menu Navigasi Utama
+Dashboard
+Produk
+Transaksi
+Laporan
+User
+Pengaturan
+Login/Logout
+2. Halaman & Konten
+1. Dashboard
+Ringkasan penjualan hari ini/bulan ini
+Grafik penjualan
+Info stok produk terendah
+Shortcut ke fitur utama
+2. Produk
+Daftar produk (tabel)
+Tambah/Edit/Hapus produk
+Manajemen kategori produk
+Pencarian & filter produk
+3. Transaksi
+Form transaksi penjualan (kasir)
+Riwayat transaksi
+Cetak struk
+4. Laporan
+Laporan penjualan harian/bulanan/custom range
+Export laporan (PDF/Excel)
+Grafik penjualan
+5. User
+Daftar user (Admin/Kasir)
+Tambah/Edit/Hapus user
+Manajemen role & hak akses
+6. Pengaturan
+Pengaturan toko (nama, alamat, logo)
+Pengaturan sistem (timezone, bahasa)
+Integrasi (printer, API, dsb)
+7. Login/Logout
+Form login (email/password)
+Register (jika dibuka untuk umum)
+Logout
+Catatan:
+Setiap halaman sebaiknya memiliki desain responsif dan akses sesuai role (Admin/Kasir).
+Jika ingin halaman tambahan:
+
+About: Info tentang NexaPOS
+Contact: Form kontak/support
+Documentation: Panduan penggunaan
